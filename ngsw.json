@@ -1,0 +1,63 @@
+{
+  "configVersion": 1,
+  "timestamp": 1779718452552,
+  "index": "/gym/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/gym/index.html",
+        "/gym/main-MRQAQEZ6.js",
+        "/gym/manifest.webmanifest",
+        "/gym/polyfills-5CFQRCPP.js",
+        "/gym/styles-4QZZQBSO.css"
+      ],
+      "patterns": []
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/gym/assets/icons/icon.svg"
+      ],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [],
+  "hashTable": {
+    "/gym/assets/icons/icon.svg": "d4467dc3f0949553fcadf611e8286518cc3aa924",
+    "/gym/index.html": "67e58fb009eee8b26e185e4d7640a1f7ca65a99c",
+    "/gym/main-MRQAQEZ6.js": "05a13277f187561e258c7013c129feddc23b0bc0",
+    "/gym/manifest.webmanifest": "2333f373b1c78bfe69dd949b26aa8c544833f0c2",
+    "/gym/polyfills-5CFQRCPP.js": "f2241e9a25858f895ce299d15f6f22e849e2fd72",
+    "/gym/styles-4QZZQBSO.css": "ba3f63a3fe8ccb5a5ff6023f60a499f6688fbb59"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}

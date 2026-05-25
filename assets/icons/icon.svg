@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Respirazione Controllata">
+  <rect width="512" height="512" rx="96" fill="#176a70"/>
+  <circle cx="256" cy="256" r="158" fill="#f3f5f1"/>
+  <path d="M256 132c60 0 108 48 108 108 0 85-108 140-108 140S148 325 148 240c0-60 48-108 108-108Z" fill="#f0b45b"/>
+  <path d="M256 156c46 0 84 38 84 84 0 57-60 101-84 117-24-16-84-60-84-117 0-46 38-84 84-84Z" fill="#176a70"/>
+</svg>
